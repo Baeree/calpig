@@ -8,13 +8,13 @@ Reads one or more read-only Proton Calendar ICS share URLs from a plain text fil
 🗓  Next 3 days — through Sun Dec 13
 
 ╭─ Thu Dec 10   today
-│ • all day            Raven off
-│ • 4:30pm–6:30pm      Courin MTB Bolton with Erok
-│ • 4:30pm–7:30pm      Judy
+│ • all day            folders due
+│ • 4:30pm–6:30pm      preparing food
+│ • 4:30pm–7:30pm      call mom
 ╰───────────────────────────────
 
 ╭─ Fri Dec 11   tomorrow
-│ • 9:30am–3:30pm      Northstar
+│ • 9:30am–3:30pm      eating at dons. 
 ╰───────────────────────────────
 ```
 
