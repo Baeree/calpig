@@ -30,11 +30,7 @@ Reads one or more read-only Proton Calendar ICS share URLs from a plain text fil
 ## Setup
 
 1. In Proton Calendar: **Settings → Calendars → ⚙️ on a calendar → Share link**, copy the link.
-2. Save your link(s) in a file (default: `~/Documents/calendar`), one URL per line:
-
-   ```
-   https://calendar.proton.me/api/calendar/v1/url/.../calendar.ics?CacheKey=...&PassphraseKey=...
-   ```
+2. Save your link(s) in a file (default: `~/Documents/calendar`), one URL per line. 
 
 3. Install:
 
